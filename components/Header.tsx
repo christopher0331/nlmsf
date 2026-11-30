@@ -8,7 +8,7 @@ import AwarenessBanner from "@/components/AwarenessBanner";
 
 const LOGO_SRC = "/images/nlmsf_logo_no_background-removebg-preview.png";
 const PHONE = "(303) 808-3437";
-const DONATE_URL = "?form=DONATE";
+const DONATE_URL = "/?form=DONATE";
 
 const FONT_HEADER = "font-quicksand relative";
 const TOP_BAR = "w-full bg-white border-b border-gray-200 min-h-[50px] relative z-[5] box-border flex items-stretch";
