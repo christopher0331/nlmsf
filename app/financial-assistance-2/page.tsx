@@ -334,9 +334,18 @@ export default function FinancialAssistance2Page() {
                 <p className="text-gray-600 text-sm mb-3">Support for travel funding for sarcoma families</p>
                 <a href="http://www.sarcoma-oma.org/" className="inline-block rounded px-3 py-1.5 text-sm font-semibold text-[#6c63ff] no-underline hover:bg-gray-100" {...ext}>Visit Website</a>
               </div>
+              <div className="rounded-lg border-t-4 border-[#ff6b6b] bg-white p-5 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md">
+                <i className="fas fa-hands-helping text-2xl text-[#6c63ff] mb-3 block" aria-hidden />
+                <h4 className="text-base font-semibold text-gray-800 mb-2">Beat the Odds Sarcoma Fund</h4>
+                <p className="text-gray-600 text-sm mb-3">Financial help for sarcoma patients, including travel grants to specialist sarcoma centers</p>
+                <div className="flex flex-wrap justify-center gap-2">
+                  <a href="https://beattheoddsfund.org/" className="inline-block rounded px-3 py-1.5 text-sm font-semibold text-[#6c63ff] no-underline hover:bg-gray-100" {...ext}>Visit Website</a>
+                  <a href="https://beattheoddsfund.org/apply" className="inline-block rounded px-3 py-1.5 text-sm font-semibold text-[#6c63ff] no-underline hover:bg-gray-100" {...ext}>How to apply for a grant</a>
+                </div>
+              </div>
             </div>
             <p className="mt-5 rounded-lg bg-gray-50 px-4 py-3 italic text-gray-600 text-sm">
-              Both organizations help patients defray costs for medical appointments. Please visit their respective websites for more information.
+              These organizations help patients defray costs for medical appointments. Please visit their respective websites for more information.
             </p>
           </section>
         </div>
