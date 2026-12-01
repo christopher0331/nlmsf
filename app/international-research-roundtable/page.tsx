@@ -34,6 +34,9 @@ export default function InternationalResearchRoundtablePage() {
           <div className="nav-section section-intro">
             <a href="#intro" className="nav-link">Introduction</a>
           </div>
+          <div className="nav-section section-gallery">
+            <a href="#roundtable-gallery" className="nav-link">Annual Meeting Gallery</a>
+          </div>
           <div className="nav-section section-publications">
             <a href="#roundtable-publications" className="nav-link">Roundtable Publications</a>
           </div>
@@ -134,30 +137,146 @@ export default function InternationalResearchRoundtablePage() {
                 <li>Clinical Trials Assessment</li>
                 <li>Imaging Strategies and Radiomics</li>
               </ul>
-              <figure id="milan-roundtable-photo" className="roundtable-group-photo">
-                <Image
-                  src="/images/roundtable/milan-roundtable-group-photo.jpg"
-                  alt="Group photo of participants at the 2026 International Leiomyosarcoma Roundtable, Milan, Italy (IEO, October 2–3, 2026)"
-                  width={2048}
-                  height={873}
-                  sizes="(min-width: 1024px) 800px, 95vw"
-                />
-                <figcaption>
-                  2026 International Leiomyosarcoma Roundtable &mdash; Milan, Italy (IEO, October 2&ndash;3, 2026)
-                </figcaption>
-              </figure>
-              <figure className="roundtable-group-photo">
-                <Image
-                  src="/images/roundtable/2024-nlmsf-spagn-roundtable-group-photo.jpg"
-                  alt="Group photo of participants at the 2024 NLMSF-SPAGN International LMS Research Roundtable, September 27, 2024"
-                  width={2000}
-                  height={1333}
-                  sizes="(min-width: 1024px) 800px, 95vw"
-                />
-                <figcaption>
-                  2024 NLMSF-SPAGN International LMS Research Roundtable &mdash; September 27, 2024
-                </figcaption>
-              </figure>
+            </div>
+          </div>
+
+          <div id="roundtable-gallery" className="content-section">
+            <h2 className="section-title indigo">Annual Meeting Gallery</h2>
+            <div className="annual-gallery">
+              <section className="gallery-year" aria-labelledby="gallery-year-2019">
+                <h3 id="gallery-year-2019" className="gallery-year-title">
+                  2019 <span className="gallery-year-place">Miami</span>
+                  <span className="gallery-year-tag">Inaugural</span>
+                </h3>
+                <div className="gallery-grid gallery-grid-single">
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2019-miami-inaugural.png"
+                        alt="International LMS Research Roundtable 2019 - Miami Inaugural"
+                        width={2076}
+                        height={1096}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>International LMS Research Roundtable 2019 - Miami Inaugural</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="gallery-year" aria-labelledby="gallery-year-2020-2021">
+                <h3 id="gallery-year-2020-2021" className="gallery-year-title">
+                  2020-2021 <span className="gallery-year-place">Virtual</span>
+                </h3>
+                <div className="gallery-grid gallery-grid-single">
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2020-2021-virtual.jpg"
+                        alt="International LMS Research Roundtable 2020-2021 - Virtual"
+                        width={1854}
+                        height={1009}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>International LMS Research Roundtable 2020-2021 - Virtual</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="gallery-year" aria-labelledby="gallery-year-2022">
+                <h3 id="gallery-year-2022" className="gallery-year-title">
+                  2022 <span className="gallery-year-place">Chicago</span>
+                </h3>
+                <div className="gallery-grid gallery-grid-single">
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2022-chicago.jpeg"
+                        alt="International LMS Research Roundtable 2022 - Chicago"
+                        width={2560}
+                        height={1920}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>International LMS Research Roundtable 2022 - Chicago</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="gallery-year" aria-labelledby="gallery-year-2023">
+                <h3 id="gallery-year-2023" className="gallery-year-title">
+                  2023 <span className="gallery-year-place">Houston</span>
+                </h3>
+                <div className="gallery-grid gallery-grid-single">
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2023-houston.jpg"
+                        alt="International LMS Research Roundtable 2023 - Houston"
+                        width={320}
+                        height={240}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>International LMS Research Roundtable 2023 - Houston</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="gallery-year" aria-labelledby="gallery-year-2024">
+                <h3 id="gallery-year-2024" className="gallery-year-title">2024</h3>
+                <div className="gallery-grid">
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2024-toronto.jpg"
+                        alt="International LMS Research Roundtable 2024 - Toronto"
+                        width={2560}
+                        height={1707}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>International LMS Research Roundtable 2024 - Toronto</figcaption>
+                  </figure>
+                  <figure className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/2024-nlmsf-spagn-roundtable-group-photo.jpg"
+                        alt="Group photo of participants at the 2024 NLMSF-SPAGN International LMS Research Roundtable, September 27, 2024"
+                        width={2000}
+                        height={1333}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>
+                      2024 NLMSF-SPAGN International LMS Research Roundtable &mdash; September 27, 2024
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="gallery-year" aria-labelledby="gallery-year-2026">
+                <h3 id="gallery-year-2026" className="gallery-year-title">
+                  2026 <span className="gallery-year-place">Milan</span>
+                </h3>
+                <div className="gallery-grid gallery-grid-single">
+                  <figure id="milan-roundtable-photo" className="gallery-card">
+                    <div className="gallery-frame">
+                      <Image
+                        src="/images/roundtable/milan-roundtable-group-photo.jpg"
+                        alt="Group photo of participants at the 2026 International Leiomyosarcoma Roundtable, Milan, Italy (IEO, October 2–3, 2026)"
+                        width={2048}
+                        height={873}
+                        sizes="(min-width: 1024px) 360px, 95vw"
+                      />
+                    </div>
+                    <figcaption>
+                      2026 International Leiomyosarcoma Roundtable &mdash; Milan, Italy (IEO, October 2&ndash;3, 2026)
+                    </figcaption>
+                  </figure>
+                </div>
+              </section>
             </div>
           </div>
 
