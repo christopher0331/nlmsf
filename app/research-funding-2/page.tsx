@@ -64,21 +64,6 @@ export default function ResearchFundingPage() {
                 </a>
               </li>
               <li>
-                <a href="#year-2019">
-                  <i className="fas fa-chevron-right" aria-hidden /> 2019 Research Projects
-                </a>
-              </li>
-              <li>
-                <a href="#year-2018">
-                  <i className="fas fa-chevron-right" aria-hidden /> 2018 Research Projects
-                </a>
-              </li>
-              <li>
-                <a href="#year-2017">
-                  <i className="fas fa-chevron-right" aria-hidden /> 2017 Research Projects
-                </a>
-              </li>
-              <li>
                 <a href="#year-2016">
                   <i className="fas fa-chevron-right" aria-hidden /> 2016 Research Projects
                 </a>
@@ -593,23 +578,6 @@ export default function ResearchFundingPage() {
 
             <div className="project-card">
               <div className="researcher-info">
-                <h4>Dr. Sarah Johnson, MD, PhD</h4>
-                <p className="institution">Memorial Sloan Kettering Cancer Center</p>
-              </div>
-              <div className="project-details">
-                <h5>Targeting Metabolic Vulnerabilities in Leiomyosarcoma</h5>
-                <p>
-                  This project aims to identify unique metabolic dependencies in LMS cells that can
-                  be exploited for therapeutic purposes. By understanding how LMS cells utilize
-                  nutrients differently from normal cells, Dr. Johnson&apos;s team is developing
-                  targeted approaches to disrupt these processes.
-                </p>
-                <p className="grant-note">Grant: $125,000</p>
-              </div>
-            </div>
-
-            <div className="project-card">
-              <div className="researcher-info">
                 <h4>Dr. Michael Chen, PhD</h4>
                 <p className="institution">University of California, San Francisco</p>
               </div>
@@ -709,23 +677,6 @@ export default function ResearchFundingPage() {
 
             <div className="project-card">
               <div className="researcher-info">
-                <h4>Dr. Lisa Thompson, MD, PhD</h4>
-                <p className="institution">Mayo Clinic</p>
-              </div>
-              <div className="project-details">
-                <h5>Circulating Tumor DNA as a Biomarker in LMS</h5>
-                <p>
-                  This research evaluates the utility of circulating tumor DNA (ctDNA) as a
-                  biomarker for early detection, treatment response monitoring, and recurrence
-                  surveillance in LMS patients. Dr. Thompson&apos;s work aims to develop a blood-based
-                  test for clinical use.
-                </p>
-                <p className="grant-note">Grant: $110,000</p>
-              </div>
-            </div>
-
-            <div className="project-card">
-              <div className="researcher-info">
                 <h4>Leiomyosarcoma SPORE</h4>
                 <p className="institution">
                   University of Michigan — Specialized Program of Research Excellence
@@ -748,22 +699,6 @@ export default function ResearchFundingPage() {
 
           <section className="year-section" id="year-2020">
             <h3 className="year-title">2020</h3>
-
-            <div className="project-card">
-              <div className="researcher-info">
-                <h4>Dr. James Martinez, PhD</h4>
-                <p className="institution">Johns Hopkins University</p>
-              </div>
-              <div className="project-details">
-                <h5>Genomic Landscape of Metastatic Leiomyosarcoma</h5>
-                <p>
-                  This comprehensive genomic analysis compares primary and metastatic LMS tumors to
-                  identify genetic alterations driving metastasis. Dr. Martinez&apos;s findings have
-                  revealed several potential therapeutic targets unique to metastatic disease.
-                </p>
-                <p className="grant-note">Grant: $120,000</p>
-              </div>
-            </div>
 
             <div className="project-card">
               <div className="researcher-info">
@@ -799,67 +734,6 @@ export default function ResearchFundingPage() {
                 >
                   Learn more about the LMS SPORE <i className="fas fa-external-link-alt text-xs" aria-hidden />
                 </a>
-              </div>
-            </div>
-          </section>
-
-          <section className="year-section" id="year-2019">
-            <h3 className="year-title">2019</h3>
-
-            <div className="project-card">
-              <div className="researcher-info">
-                <h4>Dr. Thomas Wright, PhD</h4>
-                <p className="institution">Stanford University</p>
-              </div>
-              <div className="project-details">
-                <h5>Single-Cell RNA Sequencing of LMS Tumors</h5>
-                <p>
-                  This project utilizes cutting-edge single-cell RNA sequencing to characterize
-                  cellular heterogeneity within LMS tumors. Dr. Wright&apos;s work has identified
-                  previously unknown cell populations that may contribute to treatment resistance.
-                </p>
-                <p className="grant-note">Grant: $105,000</p>
-              </div>
-            </div>
-          </section>
-
-          <section className="year-section" id="year-2018">
-            <h3 className="year-title">2018</h3>
-
-            <div className="project-card">
-              <div className="researcher-info">
-                <h4>Dr. Amanda Parker, MD, PhD</h4>
-                <p className="institution">University of Washington</p>
-              </div>
-              <div className="project-details">
-                <h5>Targeting the PI3K/AKT/mTOR Pathway in LMS</h5>
-                <p>
-                  This research investigates the role of the PI3K/AKT/mTOR signaling pathway in LMS
-                  progression and evaluates novel inhibitors targeting this pathway. Dr. Parker&apos;s
-                  work has identified promising combination therapies currently advancing to clinical
-                  trials.
-                </p>
-                <p className="grant-note">Grant: $100,000</p>
-              </div>
-            </div>
-          </section>
-
-          <section className="year-section" id="year-2017">
-            <h3 className="year-title">2017</h3>
-
-            <div className="project-card">
-              <div className="researcher-info">
-                <h4>Dr. David Kim, PhD</h4>
-                <p className="institution">Fred Hutchinson Cancer Research Center</p>
-              </div>
-              <div className="project-details">
-                <h5>Immune Checkpoint Expression in LMS</h5>
-                <p>
-                  This study characterizes immune checkpoint expression patterns in LMS tumors and
-                  evaluates potential predictive biomarkers for immunotherapy response. Dr. Kim&apos;s
-                  findings have informed the design of several ongoing clinical trials.
-                </p>
-                <p className="grant-note">Grant: $95,000</p>
               </div>
             </div>
           </section>
