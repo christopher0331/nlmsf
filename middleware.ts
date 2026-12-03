@@ -15,6 +15,24 @@ const WP_SITEMAP_PATHS = new Set([
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
+  // Flyer and social posts print NLMSF.ORG/DONATE. The path is case-sensitive
+  // on Netlify, so /DONATE and /Donate 404. Fold every casing onto /donate/.
+  // ?form= on this path is the donation checkout — send it to the homepage
+  // URL that opens FundraiseUp (?form=DONATE), keeping any other params.
+  if (/^\/donate\/?$/i.test(pathname)) {
+    const url = request.nextUrl.clone();
+    if (searchParams.has("form")) {
+      url.pathname = "/";
+      const redirect = NextResponse.redirect(url, 307);
+      redirect.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+      return redirect;
+    }
+    if (pathname !== "/donate/") {
+      url.pathname = "/donate/";
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   if (pathname === "/wp-login.php" || pathname.startsWith("/wp-login.php")) {
     return new NextResponse(null, { status: 410 });
   }
