@@ -2,6 +2,17 @@
   "_schema": "The homepage shows the 3 newest objects in posts. To publish, append an object here — do not change component code. id: stable unique slug, usually YYYY-MM-DD plus the first words of the post. date: ISO date or datetime (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS); newer dates rank first, and the same date keeps earlier array order. text: the post copy. url (optional): link for Read on LinkedIn; omit it to use https://www.linkedin.com/company/national-leiomyosarcoma-foundation-nlmsf/. image (optional): a site path (/images/...) or an https image URL.",
   "posts": [
     {
+      "id": "2026-12-10-great-new-tool",
+      "date": "2026-12-10",
+      "text": "Great new tool to make valuable data readily accessible. Thanks Sarcoma Patient Advocacy Global Network (SPAGN)!",
+      "url": "https://www.linkedin.com/posts/national-leiomyosarcoma-foundation-nlmsf_great-new-tool-to-make-valuable-data-readily-activity-7536840736319684608--pdr"
+    },
+    {
+      "id": "2026-11-24-as-we-enter-the-holiday",
+      "date": "2026-11-24",
+      "text": "As we enter the holiday season we want to take a moment and thank all of our donors and partners. Your contributions, whether financial, expertise, time, or an encouraging word we value them all. We humbly ask to continue your support and bring a friend or colleague alongside you! Together we can make sure no sarcoma sufferer is alone. Please think of us on December 1st! nlmsf.org/donate/"
+    },
+    {
       "id": "2026-11-14-to-our-caregivers",
       "date": "2026-11-14",
       "text": "To our caregivers: We see you. We appreciate you. We thank you. Let us serve you! Please check out our resources just for you."
@@ -25,11 +36,6 @@
       "id": "2026-10-15-to-our-extraordinary",
       "date": "2026-10-15",
       "text": "To Our Extraordinary LMS Research Community — With Heartfelt Gratitude. Eight years of success of the NLMSF–SPAGN International LMS Research Roundtable in Milan — because of YOU."
-    },
-    {
-      "id": "2026-11-24-as-we-enter-the-holiday",
-      "date": "2026-11-24",
-      "text": "As we enter the holiday season we want to take a moment and thank all of our donors and partners. Your contributions, whether financial, expertise, time, or an encouraging word we value them all. We humbly ask to continue your support and bring a friend or colleague alongside you! Together we can make sure no sarcoma sufferer is alone. Please think of us on December 1st! nlmsf.org/donate/"
     }
   ]
 }
