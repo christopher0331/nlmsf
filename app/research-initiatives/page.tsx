@@ -14,7 +14,6 @@ const NAV = [
   { href: "#introduction", label: "Introduction" },
   { href: "#roundtable", label: "International LMS Research Roundtable" },
   { href: "#lms-information", label: "LMS Information" },
-  { href: "#position-paper", label: "Position Paper" },
   { href: "#publications", label: "Research Publications" },
   { href: "#general-sarcoma", label: "General Sarcoma" },
   { href: "#voices", label: "Voices" },
@@ -94,19 +93,21 @@ export default function ResearchInitiativesPage() {
     <main className="research-initiatives-page">
       <div className="ri-wrap">
         <section className="ri-hero">
-          <div className="ri-hero-badge">Research</div>
-          <h1 className="ri-hero-title">Research Initiatives</h1>
-          <p className="ri-hero-sub">
-            Where Purpose Meets Progress — accelerating LMS research through collaboration between
-            scientists and patient communities.
-          </p>
-          <div className="ri-hero-ctas">
-            <a href="https://nlmsf.org/donate/" {...ext} className="ri-btn ri-btn-primary">
-              Donate Now
-            </a>
-            <a href="https://nlmsf.org/support/" {...ext} className="ri-btn ri-btn-outline">
-              Support Research
-            </a>
+          <div className="ri-hero-inner">
+            <div className="ri-hero-badge">Research</div>
+            <h1 className="ri-hero-title">Research Initiatives</h1>
+            <p className="ri-hero-sub">
+              Where Purpose Meets Progress — accelerating LMS research through collaboration between
+              scientists and patient communities.
+            </p>
+            <div className="ri-hero-ctas">
+              <a href="https://nlmsf.org/donate/" {...ext} className="ri-btn ri-btn-primary">
+                Donate Now
+              </a>
+              <a href="https://nlmsf.org/support/" {...ext} className="ri-btn ri-btn-outline">
+                Support Research
+              </a>
+            </div>
           </div>
         </section>
 
@@ -179,6 +180,7 @@ export default function ResearchInitiativesPage() {
                     alt="International Leiomyosarcoma Research Roundtable Logo"
                     width={330}
                     height={330}
+                    className="ri-roundtable-logo"
                   />
                   <Image
                     src="/images/research-initiatives/spagn.png"
@@ -212,11 +214,12 @@ export default function ResearchInitiativesPage() {
                 </ul>
                 <h3 className="ri-subtitle">Current Roundtable Workgroups</h3>
                 <ul className="ri-list">
-                  <li>LMS Cell Lines / PDX Models</li>
-                  <li>Multiomics</li>
                   <li>Gynecologic / STUMP</li>
-                  <li>Clinical Trials Assessment</li>
                   <li>Imaging Strategies and Radiomics</li>
+                  <li>LMS Cell Lines / PDX Models</li>
+                  <li>LMS ct-DNA</li>
+                  <li>LMS Targets</li>
+                  <li>Multiomics</li>
                 </ul>
               </div>
             </section>
@@ -238,78 +241,47 @@ export default function ResearchInitiativesPage() {
               </div>
             </section>
 
-            <section className="ri-section" id="position-paper">
-              <h2 className="ri-section-title">Unmet Needs &amp; Future Perspectives</h2>
-              <div className="ri-split">
-                <div className="ri-card">
-                  <div className="ri-logo-block">
-                    <Image
-                      src="/images/research-initiatives/cancers.png"
-                      alt="Cancers diagram"
-                      width={307}
-                      height={103}
-                      sizes="220px"
-                    />
-                  </div>
-                  <h3>NLMSF &amp; SPAEN Position Paper</h3>
-                  <p>
-                    Unmet Medical Needs and Future Perspectives for Leiomyosarcoma Patients — a
-                    position paper from the National Leiomyosarcoma Foundation (NLMSF) and Sarcoma
-                    Patients EuroNet (SPAEN).
-                  </p>
-                  <p>
-                    <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924026/" {...ext}>
-                      Learn more (NIH/PMC)
-                    </a>
-                  </p>
-                </div>
-
-                <div className="ri-card ri-person">
-                  <Image
-                    src="/images/research-initiatives/bernd-kasper.jpg"
-                    alt="Bernd Kasper, MD, PhD"
-                    width={150}
-                    height={150}
-                    sizes="96px"
-                    className="ri-avatar"
-                  />
-                  <div className="ri-person-info">
-                    <h4>Principal Author: Bernd Kasper, MD, PhD</h4>
-                    <p>
-                      Professor, Universitätsmedizin Mannheim | NLMSF–SPAEN Executive Committee |
-                      International LMS Research Roundtable
-                    </p>
-                    <p>
-                      <a href="https://tarpswg.org/meet-the-experts/bernd-kasper-2/" {...ext}>
-                        About Dr. Kasper
-                      </a>
-                    </p>
-                    <hr className="ri-divider" />
-                    <p>
-                      <strong>What Clinical Trials are Needed for LMS?</strong>
-                    </p>
-                    <p>
-                      <a href="https://pubmed.ncbi.nlm.nih.gov/35275323/" {...ext}>
-                        Kasper 2022 — Research Update (PDF)
-                      </a>
-                    </p>
-                    <Image
-                      src="/images/research-initiatives/pubmed.jpg"
-                      alt="PubMed"
-                      className="ri-pubmed"
-                      width={900}
-                      height={678}
-                      sizes="168px"
-                    />
-                  </div>
-                </div>
-              </div>
-            </section>
-
             <section className="ri-section" id="publications">
               <h2 className="ri-section-title">Comprehensive Research Publications</h2>
-              <div className="ri-card">
-                <div className="ri-pub">
+              <div className="ri-pub-list">
+                <article className="ri-card ri-pub">
+                  <h3>Management of Soft Tissue and Visceral Leiomyosarcomas</h3>
+                  <p className="ri-pub-journal">
+                    <em>JAMA Oncology</em>
+                  </p>
+                  <p className="ri-pub-date">
+                    <time dateTime="2026-09-10">Published online September 10, 2026</time>
+                  </p>
+                  <p className="ri-pub-meta">
+                    Campos F, Gladdy R, Achee A, et al; Leiomyosarcoma Global Consensus Group.
+                    doi:10.1001/jamaoncol.2026.3366
+                  </p>
+                  <div className="ri-pub-links">
+                    <a
+                      href="https://jamanetwork.com/journals/jamaoncology/fullarticle/2853976"
+                      {...ext}
+                    >
+                      Read in JAMA Oncology
+                    </a>
+                    <a href="https://nlmsf.org/documents/patient-family-summary-management-of-soft-tissue-and-visceral-leiomyosarcomas.pdf">
+                      Patient-Family summary (PDF)
+                    </a>
+                  </div>
+                </article>
+
+                <article className="ri-card ri-pub">
+                  <h3>What Clinical Trials Are Needed for Treatment of Leiomyosarcoma?</h3>
+                  <p className="ri-pub-date">
+                    <time dateTime="2022-03">March 2022</time>
+                  </p>
+                  <div className="ri-pub-links">
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/35275323/" {...ext}>
+                      Read on PubMed
+                    </a>
+                  </div>
+                </article>
+
+                <article className="ri-card ri-pub">
                   <div className="ri-person-sm">
                     <Image
                       src="/images/research-initiatives/rebecca-gladdy.jpg"
@@ -327,18 +299,31 @@ export default function ResearchInitiativesPage() {
                       </div>
                     </div>
                   </div>
-                  <p>
-                    <strong>
-                      Lineage-defined leiomyosarcoma subtypes emerge years before diagnosis and
-                      determine patient survival
-                    </strong>
+                  <h3>
+                    Lineage-defined leiomyosarcoma subtypes emerge years before diagnosis and
+                    determine patient survival
+                  </h3>
+                  <p className="ri-pub-date">
+                    <time dateTime="2021-07">July 2021</time>
                   </p>
-                  <p>
+                  <div className="ri-pub-links">
                     <a href="https://www.nature.com/articles/s41467-021-24677-6" {...ext}>
                       Nature Communications (2021)
                     </a>
+                  </div>
+                </article>
+
+                <article className="ri-card ri-pub">
+                  <h3>Unmet Medical Needs and Future Perspectives for Leiomyosarcoma Patients</h3>
+                  <p className="ri-pub-date">
+                    <time dateTime="2021-02">February 2021</time>
                   </p>
-                </div>
+                  <div className="ri-pub-links">
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7924026/" {...ext}>
+                      Read on PubMed Central
+                    </a>
+                  </div>
+                </article>
               </div>
             </section>
 
