@@ -32,7 +32,7 @@ const LEFT: Program[] = [
     id: "annual-research-funding",
     title: "NLMSF Annual Research Funding",
     description: [
-      "The Foundation funds a well-vetted research project recommended by the Executive Review Committee each year, along with special projects requested of the Research Community, to support corollary studies, fellowship programs, and special research initiatives such as the Count Me In Project as one example.",
+      "The Foundation funds a well-vetted research project recommended by the Executive Review Committee each year, along with special projects requested of the Research Community, to support corollary studies, fellowship programs, and special research initiatives such as the Count Me In Project.",
     ],
     logo: `${LOGO_DIR}/annual-research-funding.webp`,
     logoAlt: "Annual Funding of LMS Research Grants logo",
@@ -103,7 +103,7 @@ const RIGHT: Program[] = [
     id: "early-career-awards",
     title: "Annual Early Career Awards",
     description: [
-      "Recognizing and encouraging the next generation of physician-scientists dedicated to LMS research.",
+      "Recognizing and encouraging the next generation of physician-scientists dedicated to LMS research and fellowship program rewards.",
     ],
     logo: `${LOGO_DIR}/early-career-awards.webp`,
     logoAlt: "NLMSF Early Career Researcher Recognition Awards logo",
