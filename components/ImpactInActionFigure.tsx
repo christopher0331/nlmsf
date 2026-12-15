@@ -32,7 +32,7 @@ const LEFT: Program[] = [
     id: "annual-research-funding",
     title: "NLMSF Annual Research Funding",
     description: [
-      "The Foundation funds a well-vetted research project recommended by the Executive Review Committee each year, along with special projects requested of the Research Community, to support corollary studies, fellowship programs, and special research initiatives such as the Count Me In Project.",
+      "The Foundation funds a well-vetted research project recommended by the Executive Review Committee each year, along with special projects requested of the Research Community, to support corollary studies, fellowship programs, and special research initiatives such as the Count Me In Project, SARC annual catalyst program.",
     ],
     logo: `${LOGO_DIR}/annual-research-funding.webp`,
     logoAlt: "Annual Funding of LMS Research Grants logo",
