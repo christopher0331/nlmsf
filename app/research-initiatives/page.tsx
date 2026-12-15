@@ -93,19 +93,21 @@ export default function ResearchInitiativesPage() {
     <main className="research-initiatives-page">
       <div className="ri-wrap">
         <section className="ri-hero">
-          <div className="ri-hero-badge">Research</div>
-          <h1 className="ri-hero-title">Research Initiatives</h1>
-          <p className="ri-hero-sub">
-            Where Purpose Meets Progress — accelerating LMS research through collaboration between
-            scientists and patient communities.
-          </p>
-          <div className="ri-hero-ctas">
-            <a href="https://nlmsf.org/donate/" {...ext} className="ri-btn ri-btn-primary">
-              Donate Now
-            </a>
-            <a href="https://nlmsf.org/support/" {...ext} className="ri-btn ri-btn-outline">
-              Support Research
-            </a>
+          <div className="ri-hero-inner">
+            <div className="ri-hero-badge">Research</div>
+            <h1 className="ri-hero-title">Research Initiatives</h1>
+            <p className="ri-hero-sub">
+              Where Purpose Meets Progress — accelerating LMS research through collaboration between
+              scientists and patient communities.
+            </p>
+            <div className="ri-hero-ctas">
+              <a href="https://nlmsf.org/donate/" {...ext} className="ri-btn ri-btn-primary">
+                Donate Now
+              </a>
+              <a href="https://nlmsf.org/support/" {...ext} className="ri-btn ri-btn-outline">
+                Support Research
+              </a>
+            </div>
           </div>
         </section>
 
