@@ -337,6 +337,14 @@ export default function Header() {
                             </li>
                             <li>
                               <Link
+                                href="/clinical-trials-research-information/clinical-trials-spotlight"
+                                className={DROPDOWN_LINK}
+                              >
+                                Clinical Trials Spotlight
+                              </Link>
+                            </li>
+                            <li>
+                              <Link
                                 href="/sarcoma-centers"
                                 className={DROPDOWN_LINK}
                               >
@@ -1152,6 +1160,15 @@ export default function Header() {
                       onClick={() => setMobileNavOpen(false)}
                     >
                       Clinical Trials Research Information
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/clinical-trials-research-information/clinical-trials-spotlight"
+                      className={MOBILE_SUBMENU_LINK}
+                      onClick={() => setMobileNavOpen(false)}
+                    >
+                      Clinical Trials Spotlight
                     </Link>
                   </li>
                   <li>
