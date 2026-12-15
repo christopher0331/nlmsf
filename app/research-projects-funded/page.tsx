@@ -1,5 +1,105 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
+
+const NCI_LMS_SPORE_URL = "https://dctd.cancer.gov/research/spores/state/umich-sarcoma";
+
+function SporeCurrentOverview() {
+  return (
+    <section
+      aria-labelledby="lms-spore-current-overview"
+      className="mt-6 rounded-xl border border-rose-300 bg-white p-4 shadow-sm sm:p-5"
+    >
+      <h3 id="lms-spore-current-overview" className="text-base font-extrabold text-rose-950">
+        Current SPORE Overview
+      </h3>
+      <p className="mt-1 text-xs leading-relaxed text-slate-600">
+        Source: National Cancer Institute,{" "}
+        <a
+          href={NCI_LMS_SPORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-rose-800 underline underline-offset-2 hover:text-rose-950"
+        >
+          University of Michigan/Brigham and Women&rsquo;s Hospital Leiomyosarcoma (LMS) SPORE
+        </a>
+        {". NCI page updated July 23, 2025."}
+      </p>
+
+      <p className="mt-4 text-sm leading-relaxed text-slate-800">
+        The NCI page titles this grant{" "}
+        <strong>
+          Genetics and Genomics of Leiomyosarcoma (LMS): Improved understanding of cancer biology
+          and new approaches to diagnosis and treatment.
+        </strong>
+      </p>
+      <p className="mt-3 text-sm leading-relaxed text-slate-800">
+        <strong>Principal Investigators:</strong> Scott M. Schuetze, M.D., Ph.D. (University of
+        Michigan) and Jonathan A. Fletcher, M.D. (Brigham and Women&rsquo;s Hospital).
+      </p>
+      <p className="mt-3 text-sm leading-relaxed text-slate-800">
+        The team spans institutions across the United States, Canada, and Australia, including the
+        University of Toronto, The Ohio State University, Mayo Clinic, Huntsman Cancer Institute,
+        Dana Farber Cancer Institute and Brigham and Women&rsquo;s Hospital at Harvard (DFCI/BWH),
+        Memorial Sloan Kettering Cancer Center (MSKCC), the Garvan Institute/University of New South
+        Wales, Cold Spring Harbor National Laboratory, and the University of Michigan.
+      </p>
+      <p className="mt-3 text-sm leading-relaxed text-slate-800">
+        The program includes <strong>3 projects</strong>, <strong>3 cores</strong> (Administrative,
+        Biospecimen, and Data Analysis), and <strong>2 programs</strong> (Career Enhancement and
+        Developmental Research).
+      </p>
+
+      <ul className="mt-4 space-y-3">
+        <li className="rounded-lg bg-rose-50 px-3 py-3 sm:px-4">
+          <p className="text-sm font-semibold leading-snug text-slate-900">
+            Project 1: Genomic Vulnerabilities in Leiomyosarcoma (LMS)
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-slate-700">
+            This project targets the dependency on the non-homologous end joining DNA repair
+            pathway and the associated enzyme DNA-PK (DNA-activated protein kinase). It includes a
+            Phase 1/2 clinical trial of low-dose doxorubicin combined with peposertib (a DNA-PK
+            inhibitor).
+          </p>
+        </li>
+        <li className="rounded-lg bg-rose-50 px-3 py-3 sm:px-4">
+          <p className="text-sm font-semibold leading-snug text-slate-900">
+            Project 2: Understanding and Exploiting the Genetic Basis of LMS Development
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-slate-700">
+            The NCI describes this as the first comprehensive genetic epidemiology study focused on
+            LMS. It includes Li-Fraumeni Syndrome and germline TP53 variants (inherited changes in
+            the TP53 gene).
+          </p>
+        </li>
+        <li className="rounded-lg bg-rose-50 px-3 py-3 sm:px-4">
+          <p className="text-sm font-semibold leading-snug text-slate-900">
+            Project 3: Applying Liquid Biopsy Technologies to Detect Clinical Response and
+            Mechanisms of Resistance in the Treatment of LMS
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-slate-700">
+            Its objectives are to collect and analyze serial liquid biopsy samples (blood samples
+            taken over time) from more than 200 patients with metastatic LMS enrolled in a
+            randomized prospective clinical trial, and to study circulating tumor DNA (ctDNA), tumor
+            DNA found in the blood, as a biomarker of prognosis and treatment response.
+          </p>
+        </li>
+      </ul>
+
+      <p className="mt-4">
+        <a
+          href={NCI_LMS_SPORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-start gap-1.5 text-sm font-semibold text-rose-800 underline-offset-2 hover:text-rose-950 hover:underline"
+        >
+          <i className="fas fa-external-link-alt mt-1 shrink-0 text-xs" aria-hidden />
+          <span>Read the current NCI SPORE page</span>
+        </a>
+      </p>
+    </section>
+  );
+}
 
 export const metadata: Metadata = {
   title: "NLMSF Research Projects Funded | National Leiomyosarcoma Foundation",
@@ -7,7 +107,19 @@ export const metadata: Metadata = {
     "An overview of the research programs and initiatives funded by the National Leiomyosarcoma Foundation, including the LMS SPORE, Catalyst Program, SASS, Count Me In, and Early Career Awards.",
 };
 
-const programs = [
+type FundedProgram = {
+  id: string;
+  icon: string;
+  color: string;
+  label: string;
+  partners: string;
+  amounts: { label: string; amount: string }[];
+  description: ReactNode;
+  link?: { href: string; label: string; internal?: boolean };
+  update?: ReactNode;
+};
+
+const programs: FundedProgram[] = [
   {
     id: "lms-spore",
     icon: "fas fa-dna",
@@ -48,6 +160,7 @@ const programs = [
       href: "https://medschool.umich.edu/labs-departments/centers/cancer-research/specialized-programs-research-excellence-spore/leiomyosarcoma-lms-spore",
       label: "Learn More About the LMS SPORE at University of Michigan",
     },
+    update: <SporeCurrentOverview />,
   },
   {
     id: "catalyst",
@@ -306,6 +419,8 @@ export default function ResearchProjectsFundedPage() {
                     )}
                   </div>
                 )}
+
+                {program.update}
               </div>
             </div>
           );
