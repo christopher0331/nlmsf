@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { CLINICAL_TRIALS_SPOTLIGHT_PATH } from "@/lib/clinical-trials-spotlight";
 
 export const metadata: Metadata = {
   title: "Clinical Trials & Research Information | NLMSF",
@@ -79,6 +80,9 @@ export default function ClinicalTrialsResearchInformationPage() {
               Page Contents
             </h3>
             <div className="flex flex-col gap-1">
+              <Link href={CLINICAL_TRIALS_SPOTLIGHT_PATH} className="block py-2 pl-4 border-l-4 border-violet-600 text-gray-600 no-underline font-medium text-sm hover:text-violet-700 hover:border-violet-700 transition-colors">
+                Clinical Trials Spotlight
+              </Link>
               <a href="#clinical-trials" className="block py-2 pl-4 border-l-4 border-blue-500 text-gray-600 no-underline font-medium text-sm hover:text-blue-600 hover:border-blue-600 transition-colors">
                 Clinical Trials Basics
               </a>
@@ -99,6 +103,33 @@ export default function ClinicalTrialsResearchInformationPage() {
         </aside>
 
         <div className="min-w-0">
+          <section className="mb-12" aria-labelledby="clinical-trials-spotlight-heading">
+            <h2 id="clinical-trials-spotlight-heading" className="text-xl md:text-2xl font-bold mb-6 pb-2 border-b-2 border-violet-200 text-violet-700">
+              Clinical Trials Spotlight
+            </h2>
+            <div className="rounded-xl border border-violet-200 p-6" style={{ background: "linear-gradient(135deg, #faf5ff, #eef2ff)" }}>
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ background: "linear-gradient(135deg, #7e22ce, #4338ca)" }}>
+                  <i className="fas fa-microscope text-white" aria-hidden />
+                </div>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-widest text-violet-700 mb-1">
+                    Clinical Trial Spotlight | San Diego CA
+                  </p>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">
+                    RESEARCH SPOTLIGHT: Global Variations in Patterns of Care for Retroperitoneal Sarcoma.
+                  </h3>
+                  <p className="text-gray-600 mb-3">
+                    A patient-friendly summary of Snow H, et al., Annals of Surgery, June 16, 2025. The series also includes the FDA Oncology Center of Excellence Rare Cancers program and CURE ID.
+                  </p>
+                  <Link href={CLINICAL_TRIALS_SPOTLIGHT_PATH} className="inline-flex items-center gap-2 py-3 px-5 rounded-lg font-semibold text-white no-underline shadow-md transition-all hover:shadow-lg hover:-translate-y-0.5" style={{ background: "linear-gradient(135deg, #7e22ce, #4338ca)" }}>
+                    <i className="fas fa-book-open" aria-hidden /> Read the Clinical Trials Spotlight
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </section>
+
           {/* Clinical Trials Basics */}
           <section id="clinical-trials" className="mb-12 scroll-mt-24">
             <h2 className="text-xl md:text-2xl font-bold mb-6 pb-2 border-b-2 border-blue-200 text-blue-700">
