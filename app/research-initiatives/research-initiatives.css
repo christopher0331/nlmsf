@@ -1,408 +1,570 @@
- .research-initiatives-page {
-   font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
-     "Apple Color Emoji", "Segoe UI Emoji";
-   color: #111827;
- }
- 
- .research-initiatives-page *,
- .research-initiatives-page *::before,
- .research-initiatives-page *::after {
-   box-sizing: border-box;
- }
- 
- .research-initiatives-page img {
-   max-width: 100%;
-   height: auto;
-   display: block;
- }
- 
- .research-initiatives-page a {
-   color: #4338ca;
-   text-decoration: none;
- }
- 
- .research-initiatives-page a:hover {
-   text-decoration: underline;
- }
- 
- .ri-layout {
-   max-width: 1200px;
-   margin: 0 auto;
-   padding: 2.5rem 1.5rem 4rem;
-   display: flex;
-   flex-direction: column;
-   gap: 2rem;
- }
- 
- .ri-main {
-   min-width: 0;
- }
- 
- /* Hero */
- .ri-hero {
-   position: relative;
-   overflow: hidden;
-   background: linear-gradient(135deg, #7e22ce 0%, #4338ca 35%, #0ea5e9 100%);
-   color: #fff;
-   border-radius: 16px;
-   padding: 56px 24px;
-   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-  margin: 2rem auto 0;
+/* Research Initiatives — scoped under .research-initiatives-page.
+   Light hero, one section-title treatment, and AA contrast on text,
+   links, and buttons. Matches the International Research Roundtable page. */
+
+.research-initiatives-page {
+  font-family: var(--font-quicksand), ui-sans-serif, system-ui, sans-serif;
+  color: #1f2937;
+  line-height: 1.6;
+  background: #f8fafc;
+}
+
+.research-initiatives-page *,
+.research-initiatives-page *::before,
+.research-initiatives-page *::after {
+  box-sizing: border-box;
+}
+
+.research-initiatives-page img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.research-initiatives-page h1,
+.research-initiatives-page h2,
+.research-initiatives-page h3,
+.research-initiatives-page h4 {
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111827;
+}
+
+.research-initiatives-page p {
+  margin: 0;
+}
+
+.research-initiatives-page p + p {
+  margin-top: 0.85rem;
+}
+
+.research-initiatives-page a {
+  color: #3730a3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.research-initiatives-page a:hover {
+  color: #312e81;
+}
+
+.research-initiatives-page a:focus-visible {
+  outline: 3px solid #312e81;
+  outline-offset: 3px;
+}
+
+.ri-wrap {
   max-width: 1200px;
- }
- 
- .ri-hero-inner {
-   max-width: 1100px;
-   margin: 0 auto;
-   text-align: center;
- }
- 
- .ri-hero-badge {
-   display: inline-block;
-   background: rgba(255, 255, 255, 0.15);
-   border: 1px solid rgba(255, 255, 255, 0.3);
-   padding: 6px 12px;
-   border-radius: 999px;
-   font-weight: 600;
-   margin-bottom: 12px;
- }
- 
- .ri-hero-title {
-   font-size: 40px;
-   line-height: 1.1;
-   margin: 8px 0 10px;
-   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
- }
- 
- .ri-hero-sub {
-   max-width: 800px;
-   margin: 0 auto 18px;
-   font-size: 18px;
-   opacity: 0.95;
- }
- 
- .ri-hero-ctas {
-   display: flex;
-   gap: 12px;
-   justify-content: center;
-   flex-wrap: wrap;
- }
- 
- .ri-btn {
-   display: inline-block;
-   padding: 10px 16px;
-   border-radius: 10px;
-   font-weight: 700;
-   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s;
-   text-align: center;
- }
- 
- .ri-btn-primary {
-   background: #6a3ea1;
-   color: #fff;
-   box-shadow: 0 6px 16px rgba(106, 62, 161, 0.35);
- }
- 
- .ri-btn-primary:hover {
-   transform: translateY(-1px);
-   box-shadow: 0 10px 20px rgba(106, 62, 161, 0.4);
- }
- 
- .ri-btn-outline {
-   background: transparent;
-   border: 2px solid #fff;
-   color: #fff;
- }
- 
- .ri-hero-decor {
-   position: absolute;
-   inset: -20%;
-   background: radial-gradient(600px 300px at 20% 20%, rgba(255, 255, 255, 0.18), transparent 60%),
-     radial-gradient(600px 300px at 80% 30%, rgba(255, 255, 255, 0.14), transparent 60%);
-   pointer-events: none;
- }
- 
- /* Sections */
- .ri-section {
-   margin: 32px auto;
-   max-width: 1100px;
-   padding: 0 16px;
- }
- 
- .ri-section-title {
-   font-size: 26px;
-   margin: 0 0 14px;
-   padding: 10px 14px;
-   border-radius: 12px;
-   color: #fff;
- }
- 
- .gradient-purple {
-   background: linear-gradient(90deg, #7e22ce, #4338ca);
- }
- 
- .gradient-indigo {
-   background: linear-gradient(90deg, #4338ca, #3730a3);
- }
- 
- .gradient-teal {
-   background: linear-gradient(90deg, #10b981, #047857);
- }
- 
- .gradient-pink {
-   background: linear-gradient(90deg, #ec4899, #be185d);
- }
- 
- .gradient-blue {
-   background: linear-gradient(90deg, #0ea5e9, #2563eb);
- }
- 
- .gradient-amber {
-   background: linear-gradient(90deg, #f59e0b, #b45309);
- }
- 
- /* Cards & grids */
- .ri-card {
-   background: #ffffff;
-   border: 1px solid #e5e7eb;
-   border-radius: 12px;
-   padding: 16px;
-   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
- }
- 
- .ri-hover:hover {
-   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
-   transform: translateY(-1px);
- }
- 
- .ri-center {
-   text-align: center;
- }
- 
- .ri-grid {
-   display: grid;
-   grid-template-columns: 1fr;
-   gap: 16px;
- }
- 
- .ri-grid-2 {
-   display: grid;
-   grid-template-columns: 1fr;
-   gap: 16px;
- }
- 
- .ri-subtitle {
-   margin-top: 12px;
- }
- 
- /* Person blocks */
- .ri-person {
-   display: grid;
-   grid-template-columns: 120px 1fr;
-   gap: 12px;
-   align-items: start;
- }
- 
- .ri-person img {
-   width: 120px;
-   height: 120px;
-   object-fit: cover;
-   border-radius: 10px;
- }
- 
- .ri-person-info h4 {
-   margin: 0 0 6px;
-   font-size: 18px;
-   color: #111827;
- }
- 
- .ri-person-sm {
-   display: grid;
-   grid-template-columns: 80px 1fr;
-   gap: 10px;
-   align-items: center;
-   margin-bottom: 8px;
- }
- 
- .ri-person-sm img {
-   width: 80px;
-   height: 86px;
-   object-fit: cover;
-   border-radius: 8px;
- }
- 
- .ri-person-text {
-   color: #111827;
- }
- 
- .ri-pub {
-   display: grid;
-   gap: 8px;
- }
- 
- /* Quotes */
- .ri-quote img {
-   width: 120px;
-   height: 120px;
-   object-fit: cover;
-   border-radius: 50%;
-   margin-bottom: 8px;
- }
- 
- .ri-quote h3 {
-   margin: 6px 0 8px;
-   font-size: 16px;
-   color: #1f2937;
- }
- 
- .ri-quote p {
-   color: #374151;
- }
- 
- /* Logos */
- .ri-logos {
-   display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-   gap: 16px;
-   align-items: center;
-   margin-bottom: 12px;
- }
- 
- .ri-logos img {
-   max-height: 90px;
-   width: auto;
-   margin: 0 auto;
-   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-   border: 1px solid #e5e7eb;
-   border-radius: 12px;
-   padding: 10px 14px;
-   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
-   transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.2s ease;
-   filter: saturate(0.9) contrast(1.05);
- }
- 
- .ri-logos img:hover {
-   transform: translateY(-2px);
-   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
-   filter: saturate(1.05) contrast(1.08);
- }
- 
- .ri-logos.small img {
-   max-height: 120px;
- }
- 
- .ri-badge-logo {
-   margin: 0 auto;
- }
- 
- /* Notes */
- .ri-note {
-   border-left: 4px solid #e5e7eb;
-   padding: 12px 14px;
-   border-radius: 8px;
-   background: #f9fafb;
- }
- 
- .ri-note-green {
-   border-color: #10b981;
-   background: #ecfdf5;
- }
- 
- /* Sidebar */
- .ri-sidebar {
-   display: grid;
-   gap: 16px;
- }
- 
- .ri-side-nav {
-  display: grid;
-  gap: 6px;
-   background: #ffffff;
-   border: 1px solid #e5e7eb;
-   border-radius: 12px;
-   padding: 12px;
- }
- 
- .ri-side-link {
-   display: grid;
-   grid-auto-flow: column;
-   align-items: center;
-  gap: 6px;
-  padding: 6px 8px;
-   border-radius: 8px;
-   color: #4338ca;
-  background: transparent;
-   border: 1px solid transparent;
-  font-size: 0.9rem;
-  line-height: 1.2;
-  transition: background 0.15s, transform 0.15s;
- }
- 
- .ri-side-link:hover {
-   background: #eef2ff;
-   transform: translateX(2px);
- }
- 
- .ri-side-cta {
-   background: linear-gradient(135deg, #7e22ce, #4338ca);
-   color: #fff;
-   border-radius: 12px;
-   padding: 16px;
-   box-shadow: 0 8px 22px rgba(67, 56, 202, 0.25);
- }
- 
- .ri-side-cta h3 {
-   margin: 0 0 6px;
- }
- 
-.ri-w-full {
-   width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+
+/* Hero — light surface so button text never sits on the purple gradient */
+.ri-hero {
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+  border: 1px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 2.75rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(49, 46, 129, 0.06);
+}
+
+.ri-hero-badge {
   display: inline-block;
- }
- 
- @media (min-width: 900px) {
-   .ri-layout {
-     flex-direction: row;
-     align-items: flex-start;
-   }
- 
-   .ri-sidebar {
-     position: sticky;
-     top: 24px;
-    width: 280px;
-     max-height: calc(100vh - 48px);
-     overflow-y: auto;
-    order: 0;
-   }
+  background: #ffffff;
+  color: #312e81;
+  border: 1px solid #c7d2fe;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+
+.ri-hero-title {
+  font-size: 2.25rem;
+  margin: 0 0 0.75rem;
+  color: #111827;
+}
+
+.ri-hero-sub {
+  max-width: 40rem;
+  margin: 0 auto 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+.ri-hero-ctas {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ri-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.research-initiatives-page a.ri-btn,
+.research-initiatives-page a.ri-btn:hover {
+  text-decoration: none;
+}
+
+.research-initiatives-page a.ri-btn-primary {
+  background: #4338ca;
+  color: #ffffff;
+  border: 2px solid #4338ca;
+}
+
+.research-initiatives-page a.ri-btn-primary:hover {
+  background: #3730a3;
+  border-color: #3730a3;
+  color: #ffffff;
+}
+
+.research-initiatives-page a.ri-btn-outline {
+  background: #ffffff;
+  color: #312e81;
+  border: 2px solid #4338ca;
+}
+
+.research-initiatives-page a.ri-btn-outline:hover {
+  background: #eef2ff;
+  color: #312e81;
+}
+
+.research-initiatives-page a.ri-btn-light {
+  background: #ffffff;
+  color: #312e81;
+  border: 2px solid #ffffff;
+}
+
+.research-initiatives-page a.ri-btn-light:hover {
+  background: #e0e7ff;
+  color: #312e81;
+}
+
+.ri-w-full {
+  width: 100%;
+}
+
+/* Layout */
+.ri-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-top: 1.75rem;
+}
+
+.ri-main {
+  min-width: 0;
+}
+
+.ri-section {
+  scroll-margin-top: 1.25rem;
+}
+
+.ri-section + .ri-section {
+  margin-top: 2.25rem;
+}
+
+.ri-section-title {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  color: #312e81;
+  border-bottom: 3px solid #4338ca;
+}
+
+.ri-subtitle {
+  margin: 1.25rem 0 0.35rem;
+  font-size: 1.125rem;
+  color: #111827;
+}
+
+.ri-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.ri-card + .ri-card,
+.ri-note {
+  margin-top: 1rem;
+}
+
+.ri-card p,
+.ri-note p,
+.ri-person-info p {
+  color: #1f2937;
+  line-height: 1.65;
+}
+
+.ri-lead {
+  font-size: 1.0625rem;
+}
+
+.ri-note {
+  border-left: 4px solid #047857;
+  padding: 1rem 1.15rem;
+  border-radius: 10px;
+  background: #ecfdf5;
+}
+
+.ri-list {
+  margin: 0.85rem 0 0;
+  padding-left: 1.35rem;
+  list-style: disc;
+  color: #1f2937;
+}
+
+.ri-list li {
+  margin: 0.55rem 0;
+  padding-left: 0.2rem;
+  line-height: 1.6;
+}
+
+.ri-list li::marker {
+  color: #4338ca;
+}
+
+/* Roundtable partner marks */
+.ri-partner-logos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: center;
+  justify-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.ri-partner-logos img {
+  width: auto;
+  max-width: 220px;
+  height: 140px;
+  object-fit: contain;
+}
+
+/* Sidebar */
+.ri-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ri-nav-title {
+  margin: 0 0 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #312e81;
+}
+
+.ri-side-links {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.research-initiatives-page a.ri-side-link {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid #4f46e5;
+  background: #ffffff;
+  color: #312e81;
+  font-weight: 600;
+  font-size: 0.925rem;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.research-initiatives-page a.ri-side-link:hover {
+  background: #eef2ff;
+  color: #312e81;
+  text-decoration: none;
+}
+
+.ri-side-cta {
+  background: #312e81;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 1.15rem 1.2rem;
+}
+
+.ri-side-cta p {
+  margin: 0 0 0.9rem;
+  color: #eef2ff;
+  font-size: 0.975rem;
+  line-height: 1.5;
+}
+
+.ri-side-cta p.ri-side-cta-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.research-initiatives-page .ri-side-cta a:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* Position paper + publications */
+.ri-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.ri-logo-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.9rem;
+  min-height: 72px;
+}
+
+.ri-logo-block img {
+  width: auto;
+  max-width: 220px;
+  max-height: 84px;
+  object-fit: contain;
+}
+
+.ri-card h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.125rem;
+}
+
+.ri-person {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.ri-avatar,
+.ri-person > img,
+.ri-person-sm img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex: 0 0 auto;
+}
+
+.ri-person-info h4 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.ri-divider {
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+  margin: 0.9rem 0;
+}
+
+.ri-pubmed {
+  margin-top: 0.85rem;
+  width: 168px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.ri-person-sm {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.ri-person-text {
+  color: #111827;
+  min-width: 0;
+}
+
+.ri-person-text strong {
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+/* Voices */
+.ri-voices {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.ri-quote img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.75rem;
+}
+
+.ri-quote h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.05rem;
+  color: #111827;
+}
+
+/* Logo grids */
+.ri-logos,
+.ri-seals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ri-logo-card,
+.ri-seal {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  min-height: 104px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.research-initiatives-page .ri-logo-card img,
+.research-initiatives-page .ri-seal img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 72px;
+  object-fit: contain;
+}
+
+.research-initiatives-page .ri-seal img {
+  max-height: 120px;
+}
+
+@media (min-width: 700px) {
+  .ri-partner-logos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ri-partner-logos img {
+    max-width: 100%;
+    height: 150px;
+  }
+
+  .ri-person {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .ri-logos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .ri-seals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .ri-hero {
+    padding: 3.25rem 2rem;
+  }
+
+  .ri-hero-title {
+    font-size: 2.75rem;
+  }
+
+  .ri-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .ri-sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 1.5rem;
+  }
 
   .ri-side-nav {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 0.85rem 0.85rem 0.55rem;
   }
- 
-   .ri-grid {
-     grid-template-columns: repeat(3, minmax(0, 1fr));
-   }
- 
-   .ri-grid-2 {
-     grid-template-columns: repeat(2, minmax(0, 1fr));
-   }
 
- }
- 
- @media (max-width: 640px) {
-   .ri-hero {
-     padding: 42px 18px;
-   }
- 
-   .ri-hero-title {
-     font-size: 30px;
-   }
- 
-   .ri-hero-sub {
-     font-size: 16px;
-   }
- 
-   .ri-person {
-     grid-template-columns: 80px 1fr;
-   }
- }
+  .ri-side-links {
+    flex-direction: column;
+    overflow: visible;
+    gap: 0.15rem;
+    padding-bottom: 0;
+  }
+
+  .research-initiatives-page a.ri-side-link {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    border: 0;
+    border-left: 3px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    padding: 0.5rem 0.65rem;
+    min-height: 0;
+  }
+
+  .research-initiatives-page a.ri-side-link:hover {
+    background: #eef2ff;
+    border-left-color: #4338ca;
+  }
+
+  .ri-split {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
+  }
+}
+
+@media (min-width: 1100px) {
+  .ri-voices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ri-hero-title {
+    font-size: 1.85rem;
+  }
+
+  .ri-hero-sub {
+    font-size: 1.05rem;
+  }
+
+  .ri-hero-ctas .ri-btn {
+    width: 100%;
+  }
+}
