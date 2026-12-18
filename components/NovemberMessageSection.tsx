@@ -1,12 +1,18 @@
 import Image from "next/image";
+import {
+  CLINICAL_TRIAL_PERSPECTIVES_AUDIENCE,
+  CLINICAL_TRIAL_PERSPECTIVES_VISIBLE_UNTIL,
+  CLINICAL_TRIAL_PERSPECTIVES_WHEN,
+} from "@/lib/clinical-trial-perspectives";
 
 /**
- * November 2026 homepage message and Dec 3 Save the Date, from Annie Achee
+ * November 2026 homepage message and Dec 1 Save the Date, from Annie Achee
  * (Nov 14, 2026: "We can adjust this webpage tomorrow Chris"). Her text, with
- * typos fixed. Hidden automatically after the dates pass.
+ * typos fixed. The discussion series moved from December 3 to December 1, 2026.
+ * Hidden automatically after the dates pass.
  */
 const NOVEMBER_MESSAGE_UNTIL = new Date("2026-12-01T07:00:00Z"); // end of Nov 30 PT
-const SAVE_THE_DATE_UNTIL = new Date("2026-12-03T23:30:00Z"); // Dec 3, 6:30 PM ET
+const SAVE_THE_DATE_UNTIL = CLINICAL_TRIAL_PERSPECTIVES_VISIBLE_UNTIL; // Dec 1, 6:30 PM ET
 const REGISTER_URL = "https://us02web.zoom.us/meeting/register/VoucDD7cTEuVARgjrqOBTg";
 
 const MESSAGE = [
@@ -96,7 +102,10 @@ export default function NovemberMessageSection() {
                 Save the Date
               </p>
               <p className="m-0 mt-2 text-xl font-bold text-white">
-                Thursday, December 3 · 4:30 PM ET
+                {CLINICAL_TRIAL_PERSPECTIVES_WHEN}
+              </p>
+              <p className="m-0 mt-2 text-sm leading-relaxed text-white/90">
+                {CLINICAL_TRIAL_PERSPECTIVES_AUDIENCE}
               </p>
               <div className="mt-4 flex items-center gap-4">
                 <Image
