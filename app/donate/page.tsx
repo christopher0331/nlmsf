@@ -1,16 +1,26 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import GivingTuesdayLanding from "@/components/GivingTuesdayLanding";
+import { givingTuesdayMetadata, isGivingTuesdayWindow } from "@/lib/giving-tuesday";
 
-export const metadata: Metadata = {
+export const dynamic = "force-dynamic";
+
+const donateMetadata: Metadata = {
   title: "Donate | NLMSF",
   description:
     "Support the National LeiomyoSarcoma Foundation. Your donation funds vital research and support for the LMS community. One-time, monthly, planned giving, and more.",
 };
 
+export async function generateMetadata(): Promise<Metadata> {
+  if (isGivingTuesdayWindow()) return givingTuesdayMetadata("/donate/");
+  return donateMetadata;
+}
+
 const ext = { target: "_blank" as const, rel: "noopener noreferrer" };
 
 export default function DonatePage() {
+  if (isGivingTuesdayWindow()) return <GivingTuesdayLanding />;
   return (
     <main>
       {/* Hero */}
@@ -345,7 +355,7 @@ export default function DonatePage() {
                   Support vital leiomyosarcoma research and patient programs. One-time and recurring gifts accepted. Tribute and honor donations available.
                 </p>
                 <a
-                  href="/donate?form=DONATE"
+                  href="/?form=DONATE"
                   className="inline-flex items-center gap-2 rounded-full px-8 py-4 text-lg font-semibold text-white no-underline transition-all duration-300 hover:scale-[1.02] hover:shadow-xl"
                   style={{ background: "linear-gradient(135deg, #7e22ce, #4338ca)", boxShadow: "0 4px 14px rgba(126, 34, 206, 0.4)" }}
                 >
