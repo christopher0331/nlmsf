@@ -2,15 +2,20 @@ import { NextRequest, NextResponse } from "next/server";
 import { getPrisma } from "@/lib/prisma";
 import { isAuthenticated } from "@/lib/auth";
 import { etToUtc, normalizeEventDateString } from "@/lib/event-datetime";
+import {
+  persistClinicalTrialPerspectivesSchedule,
+  withClinicalTrialPerspectivesSchedule,
+} from "@/lib/clinical-trial-perspectives";
 
 export async function GET() {
   const prisma = await getPrisma();
   const now = new Date();
-  type EventRecord = { eventAt: Date };
-  const all = (await prisma.event.findMany({
+  const rows = await prisma.event.findMany({
     where: { showOnHomepage: true },
     orderBy: { eventAt: "desc" },
-  })) as EventRecord[];
+  });
+  await persistClinicalTrialPerspectivesSchedule(rows);
+  const all = rows.map((event) => withClinicalTrialPerspectivesSchedule(event));
   const upcoming = all
     .filter((e) => e.eventAt >= now)
     .sort((a, b) => a.eventAt.getTime() - b.eventAt.getTime())
