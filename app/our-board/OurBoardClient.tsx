@@ -21,6 +21,7 @@ type Member = {
   featured?: FeaturedItem[];
 };
 
+const MARYAM_DUFFEY_PHOTO = "/images/board/maryam-duffey.jpg";
 const CAROL_ROWE_PHOTO = "/images/board/carol-rowe.jpg";
 const CHRIS_ROWE_PHOTO = "/images/board/chris-rowe.jpg";
 
@@ -176,6 +177,21 @@ export default function OurBoardClient() {
 
   const directorMembers = useMemo<Member[]>(
     () => [
+      {
+        id: "maryam-duffey",
+        name: "Maryam Manteghi Duffey",
+        role: "Director",
+        imageUrl: MARYAM_DUFFEY_PHOTO,
+        bio: [
+          "Maryam Manteghi Duffey is a global business executive with more than three decades of experience in supply chain, global trade, logistics, and operations across multiple industries, including healthcare. A graduate of Clemson University and a licensed U.S. Customs Broker since 1995, she has built her career leading complex global organizations, addressing systemic challenges, and driving organizational transformation.",
+          "Her commitment to sarcoma advocacy is deeply personal. In December 2019, her best friend and chosen sister of forty-one years, Jacqui O'Neal, was diagnosed with retroperitoneal leiomyosarcoma. For more than two years, Maryam served as Jacqui's caregiver and patient advocate, confronting the complexities of the healthcare system, insurance barriers, access to specialists, and the pursuit of treatment options in the United States and internationally. Jacqui passed away in March 2022.",
+          "Having experienced healthcare from both the inside as an executive and the outside as a caregiver and patient advocate, Maryam brings a distinctive perspective to the challenges patients and families face. Caring for loved ones and witnessing profound differences in the care they received have shaped her commitment to patient education, informed self-advocacy, and healthcare equity.",
+          "As a first-generation American and the daughter of immigrants, Maryam is also deeply committed to reaching underserved communities and addressing the cultural, linguistic, and systemic barriers that can prevent patients from receiving the care they need.",
+          "In fulfillment of a promise she made to Jacqui, Maryam has written a memoir about their journey through leiomyosarcoma, a story of friendship, love, and advocacy that also explores the striking differences in care she witnessed through the experiences of her mother and mother-in-law. She has also developed a comprehensive educational guide to help sarcoma patients and caregivers understand their options, make informed decisions, and become more effective advocates for their care.",
+          "As she begins her involvement with the National Leiomyosarcoma Foundation, Maryam is eager to bring her professional expertise and personal experience to efforts that expand community outreach, strengthen patient advocacy, and advance equitable access to care. Her goal is to help ensure that every patient, regardless of background or circumstance, is seen, heard, informed, and empowered to pursue the care they deserve.",
+          "Maryam resides in Greenville, South Carolina, with her husband and daughter.",
+        ],
+      },
       {
         id: "carol-rowe",
         name: "Carol Rowe",
@@ -499,6 +515,14 @@ export default function OurBoardClient() {
                   Directors
                 </h4>
                 <ul className="nlmsf-sidebar-nav-list">
+                  <li>
+                    <a
+                      href="#maryam-duffey"
+                      className="nlmsf-sidebar-link nlmsf-sidebar-link-director"
+                    >
+                      Maryam Manteghi Duffey
+                    </a>
+                  </li>
                   <li>
                     <a
                       href="#carol-rowe"
